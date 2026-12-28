@@ -8,7 +8,7 @@
 
 A complete curling match against Vera Frost, played top-down on a sheet under the aurora. The house is painted on a sliding plate: after every end it moves exactly one ring up or down the sheet — the ghost house, rails and red drift arrow on screen always show where it goes next, so the draw weight and line you learned last end are wrong on purpose. Each end also brings a new named ice condition (Aurora Glass, Heavy Pebble, Black Ice, Thaw Edge…) with its own friction and curl, and every stone leaves a glossy frost trail: ride an old trail and your stone carries farther, sweep and you polish a brush trail that holds the stone straighter and longer.
 
-Full curling rules: eight stones per team per end, alternating deliveries, closest stone to the button scores one per stone inside the opponent's best, blank ends keep the hammer, and the hammer passes to whoever did not score. Vera reads the house like a skip — takeouts when she is lying second, guards when protecting a late lead, freezes onto her own shot stone — and sweeps her own draws.
+Full curling rules: eight stones per team per end, alternating deliveries, closest stone to the button scores one per stone inside the opponent's best, stones short of the hog line are burned, blank ends keep the hammer, and the hammer passes to whoever did not score. Vera reads the house like a skip — takeouts when she is lying second, guards when protecting a late lead, freezes onto her own shot stone — and sweeps her own draws.
 
 ## Run it
 
