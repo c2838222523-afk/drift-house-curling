@@ -3,7 +3,8 @@
 // (game/index.html and its ES modules, no library and no network request), and
 // this program hands it in. It copies game/ and screenshots/ from beside this
 // file to /output and writes /output/dossier.json, the summary the judge reads,
-// with the vendored make.fun library.
+// with the vendored make.fun library. The game: curling where the house slides
+// one ring every end, over 10 ends and 12 named ice conditions.
 //
 // Play locally: python3 -m http.server 8080 --directory game
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
