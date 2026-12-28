@@ -2,6 +2,8 @@
 // its ghost positions and drift arrow, frost and brush trails, granite stones
 // with handles and shadows, sweepers, and the broadcast HUD (end, hammer,
 // score, ice condition, stones remaining, end-by-end board).
+// The drift must read at a glance in a still screenshot: ghost houses, rails,
+// ring ticks and the red arrow all say where the target goes next end.
 
 import {
   BACK_X, CENTER_Y, DRIFT_RINGS, ENDS, H, HACK_X, HOG_X, HOUSE_X, RINGS, RING_STEP,
