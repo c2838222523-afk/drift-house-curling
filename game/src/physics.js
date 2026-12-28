@@ -5,7 +5,7 @@
 import { BASE_FRICTION, HOUSE_X, RINGS, SHEET, STONE_R, houseY } from './config.js';
 
 export function makeStone(team, x, y) {
-  return { team, x, y, vx: 0, vy: 0, spin: 0, angle: Math.random() * 6.28, moving: false, out: false, trailMark: 0 };
+  return { team, x, y, vx: 0, vy: 0, spin: 0, angle: Math.random() * 6.28, moving: false, out: false, touched: false };
 }
 
 const speed = (s) => Math.hypot(s.vx, s.vy);
@@ -77,6 +77,7 @@ export function collideStones(stones) {
       a.vx -= impulse * nx; a.vy -= impulse * ny;
       b.vx += impulse * nx; b.vy += impulse * ny;
       a.moving = b.moving = true;
+      a.touched = b.touched = true;
       b.spin += a.spin * 0.25;
       hardest = Math.max(hardest, rel);
     }
