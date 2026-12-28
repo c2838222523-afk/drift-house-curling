@@ -5,7 +5,7 @@
 // holding S. Stones leave frost trails the next stone can ride.
 
 import {
-  CENTER_Y, ENDS, H, HACK_X, HOUSE_X, SPEED_MAX, SPEED_MIN, STONES_PER_END, W,
+  CENTER_Y, ENDS, H, HACK_X, HOG_X, HOUSE_X, SPEED_MAX, SPEED_MIN, STONES_PER_END, W,
   driftDirection, houseY, iceForEnd,
 } from './config.js';
 import { checkOut, collideStones, makeStone, predictPath, scoreEnd, stepStone } from './physics.js';
@@ -191,6 +191,12 @@ function updateSlide(dt) {
   }
   if (!anyMoving) {
     stopRumble();
+    // Hog-line rule: a delivered stone that stops short of the hog line
+    // without touching another stone is burned and removed.
+    if (s && !s.out && !s.touched && s.x < HOG_X) {
+      s.out = true;
+      say('Short of the hog line — that stone is burned.');
+    }
     state.activeStone = null; state.sweep = 0; state.onFrost = false;
     const r = refreshCounting();
     if (r.team !== null) say(r.team === 0 ? `You are lying ${r.points}.` : `Vera is lying ${r.points}.`);
